@@ -1,0 +1,7 @@
+numpy<2.0  # 3DGRUT requirements may pull numpy 2, which PyTorch 2.1 does not support
+mmcv==1.6.0
+plyfile
+matplotlib
+imageio[ffmpeg]
+tensorboard
+open3d  # DyNeRF point-cloud preprocessing only

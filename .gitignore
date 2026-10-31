@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+
+# Data and outputs
+data/
+*.zip
+*.tar
+*.tar.gz
+4DGaussians/output/
+output/

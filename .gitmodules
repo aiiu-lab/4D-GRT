@@ -1,0 +1,6 @@
+[submodule "submodules/simple-knn"]
+	path = submodules/simple-knn
+	url = https://gitlab.inria.fr/bkerbl/simple-knn.git
+[submodule "submodules/3dgrut"]
+	path = submodules/3dgrut
+	url = https://github.com/shigon255/3dgrut
